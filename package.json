@@ -17,7 +17,7 @@
     "@radix-ui/react-slot": "^1.2.3",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "langchain": "^0.3.31",
+    "langchain": "^0.3.37",
     "lucide-react": "^0.541.0",
     "next": "15.5.0",
     "openai": "^5.15.0",
